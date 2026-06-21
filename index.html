@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="weather-info" id="weather-info">
+            <h2 id="city-name">London</h2>
+            <p id="date">Thursday, 20 June</p>
+            
+            <div class="weather-main">
+                <img id="weather-icon" src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Icon">
+                <h1 id="temperature">20°C</h1>
+                <p id="description">Moderate Rain</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <span id="humidity">65%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <span id="wind-speed">12 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="error-msg" id="error-msg">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>City not found. Please try again!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
